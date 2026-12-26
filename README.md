@@ -44,10 +44,10 @@ Step-by-step instructions for every player: **[docs/CLIENTS.md](docs/CLIENTS.md)
 
 | Playlist | Contents | URL |
 | --- | --- | --- |
-| **Best** | One stream per channel, best first | `https://dearbulut.github.io/iptv/playlists/best.m3u` |
-| **Working only** | Only streams that passed the last health check | `https://dearbulut.github.io/iptv/playlists/online.m3u` |
-| **Everything** | Every stream, including backups | `https://dearbulut.github.io/iptv/playlists/index.m3u` |
-| **EPG** | Programme guide for every linked channel | `https://dearbulut.github.io/iptv/epg/guide.xml.gz` |
+| **Best** | One stream per channel, best first | `https://techug256.github.io/iptvds/playlists/best.m3u` |
+| **Working only** | Only streams that passed the last health check | `https://techug256.github.io/iptvds/playlists/online.m3u` |
+| **Everything** | Every stream, including backups | `https://techug256.github.io/iptvds/playlists/index.m3u` |
+| **EPG** | Programme guide for every linked channel | `https://techug256.github.io/iptvds/epg/guide.xml.gz` |
 
 Per-country, per-category and per-language playlists: [**PLAYLISTS.md**](PLAYLISTS.md).
 
