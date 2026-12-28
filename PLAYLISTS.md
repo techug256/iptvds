@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-27 13:06 UTC**.
+> Last updated **2026-12-28 22:22 UTC**.
 
-10,501 channels with a working stream, out of 31,579 indexed. 0 streams responded on the last scan.
+10,139 channels with a working stream, out of 31,591 indexed. 0 streams responded on the last scan.
 
 ## Main playlists
 
@@ -34,69 +34,67 @@ Every playlist here is also queryable as JSON. See
 One playlist per country, best stream per channel.
 
 <details>
-<summary><b>182 playlists</b> — click to expand</summary>
+<summary><b>181 playlists</b> — click to expand</summary>
 
 | Country | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| 🇺🇸 United States | 1,700 | 1,700 | `https://techug256.github.io/iptvds/playlists/country/us.m3u` |
-| 🇮🇳 India | 789 | 789 | `https://techug256.github.io/iptvds/playlists/country/in.m3u` |
-| 🇷🇺 Russia | 422 | 422 | `https://techug256.github.io/iptvds/playlists/country/ru.m3u` |
-| 🇩🇪 Germany | 357 | 357 | `https://techug256.github.io/iptvds/playlists/country/de.m3u` |
-| 🇮🇹 Italy | 316 | 316 | `https://techug256.github.io/iptvds/playlists/country/it.m3u` |
-| 🇪🇸 Spain | 276 | 276 | `https://techug256.github.io/iptvds/playlists/country/es.m3u` |
+| 🇺🇸 United States | 1,666 | 1,666 | `https://techug256.github.io/iptvds/playlists/country/us.m3u` |
+| 🇮🇳 India | 783 | 783 | `https://techug256.github.io/iptvds/playlists/country/in.m3u` |
+| 🇷🇺 Russia | 421 | 421 | `https://techug256.github.io/iptvds/playlists/country/ru.m3u` |
+| 🇩🇪 Germany | 353 | 353 | `https://techug256.github.io/iptvds/playlists/country/de.m3u` |
+| 🇮🇹 Italy | 294 | 294 | `https://techug256.github.io/iptvds/playlists/country/it.m3u` |
+| 🇪🇸 Spain | 252 | 252 | `https://techug256.github.io/iptvds/playlists/country/es.m3u` |
 | 🇧🇷 Brazil | 237 | 237 | `https://techug256.github.io/iptvds/playlists/country/br.m3u` |
 | 🇩🇴 Dominican Republic | 235 | 235 | `https://techug256.github.io/iptvds/playlists/country/do.m3u` |
-| 🇫🇷 France | 224 | 224 | `https://techug256.github.io/iptvds/playlists/country/fr.m3u` |
-| 🇷🇴 Romania | 211 | 211 | `https://techug256.github.io/iptvds/playlists/country/ro.m3u` |
+| 🇷🇴 Romania | 206 | 206 | `https://techug256.github.io/iptvds/playlists/country/ro.m3u` |
 | 🇨🇱 Chile | 203 | 203 | `https://techug256.github.io/iptvds/playlists/country/cl.m3u` |
-| 🇬🇧 United Kingdom | 200 | 200 | `https://techug256.github.io/iptvds/playlists/country/uk.m3u` |
-| 🇦🇷 Argentina | 182 | 182 | `https://techug256.github.io/iptvds/playlists/country/ar.m3u` |
+| 🇫🇷 France | 203 | 203 | `https://techug256.github.io/iptvds/playlists/country/fr.m3u` |
+| 🇬🇧 United Kingdom | 186 | 186 | `https://techug256.github.io/iptvds/playlists/country/uk.m3u` |
 | 🇵🇪 Peru | 182 | 182 | `https://techug256.github.io/iptvds/playlists/country/pe.m3u` |
-| 🇸🇪 Sweden | 177 | 177 | `https://techug256.github.io/iptvds/playlists/country/se.m3u` |
-| 🇲🇽 Mexico | 176 | 176 | `https://techug256.github.io/iptvds/playlists/country/mx.m3u` |
-| 🇨🇳 China | 172 | 172 | `https://techug256.github.io/iptvds/playlists/country/cn.m3u` |
-| 🇹🇷 Turkiye | 169 | 169 | `https://techug256.github.io/iptvds/playlists/country/tr.m3u` |
-| 🇳🇱 Netherlands | 162 | 162 | `https://techug256.github.io/iptvds/playlists/country/nl.m3u` |
+| 🇦🇷 Argentina | 181 | 181 | `https://techug256.github.io/iptvds/playlists/country/ar.m3u` |
+| 🇨🇳 China | 173 | 173 | `https://techug256.github.io/iptvds/playlists/country/cn.m3u` |
+| 🇲🇽 Mexico | 173 | 173 | `https://techug256.github.io/iptvds/playlists/country/mx.m3u` |
+| 🇹🇷 Turkiye | 165 | 165 | `https://techug256.github.io/iptvds/playlists/country/tr.m3u` |
+| 🇳🇱 Netherlands | 156 | 156 | `https://techug256.github.io/iptvds/playlists/country/nl.m3u` |
 | 🇭🇺 Hungary | 152 | 152 | `https://techug256.github.io/iptvds/playlists/country/hu.m3u` |
-| 🇺🇦 Ukraine | 137 | 137 | `https://techug256.github.io/iptvds/playlists/country/ua.m3u` |
+| 🇸🇪 Sweden | 150 | 150 | `https://techug256.github.io/iptvds/playlists/country/se.m3u` |
+| 🇺🇦 Ukraine | 135 | 135 | `https://techug256.github.io/iptvds/playlists/country/ua.m3u` |
 | 🇨🇴 Colombia | 132 | 132 | `https://techug256.github.io/iptvds/playlists/country/co.m3u` |
 | 🇮🇩 Indonesia | 131 | 131 | `https://techug256.github.io/iptvds/playlists/country/id.m3u` |
-| 🇨🇦 Canada | 129 | 129 | `https://techug256.github.io/iptvds/playlists/country/ca.m3u` |
-| 🇵🇱 Poland | 120 | 120 | `https://techug256.github.io/iptvds/playlists/country/pl.m3u` |
-| 🇮🇷 Iran | 118 | 118 | `https://techug256.github.io/iptvds/playlists/country/ir.m3u` |
+| 🇨🇦 Canada | 125 | 125 | `https://techug256.github.io/iptvds/playlists/country/ca.m3u` |
+| 🇮🇷 Iran | 117 | 117 | `https://techug256.github.io/iptvds/playlists/country/ir.m3u` |
+| 🇵🇱 Poland | 107 | 107 | `https://techug256.github.io/iptvds/playlists/country/pl.m3u` |
 | 🇻🇳 Vietnam | 102 | 102 | `https://techug256.github.io/iptvds/playlists/country/vn.m3u` |
-| 🇵🇰 Pakistan | 92 | 92 | `https://techug256.github.io/iptvds/playlists/country/pk.m3u` |
 | 🇭🇳 Honduras | 84 | 84 | `https://techug256.github.io/iptvds/playlists/country/hn.m3u` |
 | 🇨🇿 Czech Republic | 83 | 83 | `https://techug256.github.io/iptvds/playlists/country/cz.m3u` |
 | 🇧🇴 Bolivia | 82 | 82 | `https://techug256.github.io/iptvds/playlists/country/bo.m3u` |
 | 🇪🇨 Ecuador | 81 | 81 | `https://techug256.github.io/iptvds/playlists/country/ec.m3u` |
-| 🇻🇪 Venezuela | 81 | 81 | `https://techug256.github.io/iptvds/playlists/country/ve.m3u` |
-| 🇧🇬 Bulgaria | 76 | 76 | `https://techug256.github.io/iptvds/playlists/country/bg.m3u` |
-| 🇬🇷 Greece | 75 | 75 | `https://techug256.github.io/iptvds/playlists/country/gr.m3u` |
+| 🇻🇪 Venezuela | 80 | 80 | `https://techug256.github.io/iptvds/playlists/country/ve.m3u` |
 | 🇮🇱 Israel | 75 | 75 | `https://techug256.github.io/iptvds/playlists/country/il.m3u` |
+| 🇧🇬 Bulgaria | 74 | 74 | `https://techug256.github.io/iptvds/playlists/country/bg.m3u` |
+| 🇬🇷 Greece | 74 | 74 | `https://techug256.github.io/iptvds/playlists/country/gr.m3u` |
 | 🇰🇷 South Korea | 72 | 72 | `https://techug256.github.io/iptvds/playlists/country/kr.m3u` |
 | 🇹🇭 Thailand | 69 | 69 | `https://techug256.github.io/iptvds/playlists/country/th.m3u` |
-| 🇦🇪 United Arab Emirates | 67 | 67 | `https://techug256.github.io/iptvds/playlists/country/ae.m3u` |
 | 🇵🇾 Paraguay | 67 | 67 | `https://techug256.github.io/iptvds/playlists/country/py.m3u` |
 | 🇨🇷 Costa Rica | 66 | 66 | `https://techug256.github.io/iptvds/playlists/country/cr.m3u` |
 | 🇬🇹 Guatemala | 64 | 64 | `https://techug256.github.io/iptvds/playlists/country/gt.m3u` |
 | 🇸🇰 Slovakia | 63 | 63 | `https://techug256.github.io/iptvds/playlists/country/sk.m3u` |
-| 🇶🇦 Qatar | 62 | 62 | `https://techug256.github.io/iptvds/playlists/country/qa.m3u` |
-| 🇸🇦 Saudi Arabia | 62 | 62 | `https://techug256.github.io/iptvds/playlists/country/sa.m3u` |
-| 🇮🇶 Iraq | 57 | 57 | `https://techug256.github.io/iptvds/playlists/country/iq.m3u` |
+| 🇸🇦 Saudi Arabia | 61 | 61 | `https://techug256.github.io/iptvds/playlists/country/sa.m3u` |
+| 🇵🇰 Pakistan | 60 | 60 | `https://techug256.github.io/iptvds/playlists/country/pk.m3u` |
 | 🇳🇬 Nigeria | 57 | 57 | `https://techug256.github.io/iptvds/playlists/country/ng.m3u` |
-| 🇵🇹 Portugal | 57 | 57 | `https://techug256.github.io/iptvds/playlists/country/pt.m3u` |
+| 🇮🇶 Iraq | 54 | 54 | `https://techug256.github.io/iptvds/playlists/country/iq.m3u` |
+| 🇦🇪 United Arab Emirates | 48 | 48 | `https://techug256.github.io/iptvds/playlists/country/ae.m3u` |
+| 🇵🇹 Portugal | 46 | 46 | `https://techug256.github.io/iptvds/playlists/country/pt.m3u` |
 | 🇦🇺 Australia | 38 | 38 | `https://techug256.github.io/iptvds/playlists/country/au.m3u` |
 | 🇰🇪 Kenya | 38 | 38 | `https://techug256.github.io/iptvds/playlists/country/ke.m3u` |
 | 🇲🇳 Mongolia | 37 | 37 | `https://techug256.github.io/iptvds/playlists/country/mn.m3u` |
 | 🇨🇭 Switzerland | 36 | 36 | `https://techug256.github.io/iptvds/playlists/country/ch.m3u` |
 | 🇹🇼 Taiwan | 36 | 36 | `https://techug256.github.io/iptvds/playlists/country/tw.m3u` |
-| 🇧🇪 Belgium | 35 | 35 | `https://techug256.github.io/iptvds/playlists/country/be.m3u` |
 | 🇷🇸 Serbia | 35 | 35 | `https://techug256.github.io/iptvds/playlists/country/rs.m3u` |
+| 🇧🇪 Belgium | 33 | 33 | `https://techug256.github.io/iptvds/playlists/country/be.m3u` |
 | 🇸🇻 El Salvador | 33 | 33 | `https://techug256.github.io/iptvds/playlists/country/sv.m3u` |
-| 🇦🇹 Austria | 31 | 31 | `https://techug256.github.io/iptvds/playlists/country/at.m3u` |
-| 🇪🇬 Egypt | 31 | 31 | `https://techug256.github.io/iptvds/playlists/country/eg.m3u` |
 | 🇱🇧 Lebanon | 31 | 31 | `https://techug256.github.io/iptvds/playlists/country/lb.m3u` |
+| 🇦🇹 Austria | 30 | 30 | `https://techug256.github.io/iptvds/playlists/country/at.m3u` |
 | 🇭🇰 Hong Kong | 29 | 29 | `https://techug256.github.io/iptvds/playlists/country/hk.m3u` |
 | 🇲🇰 North Macedonia | 29 | 29 | `https://techug256.github.io/iptvds/playlists/country/mk.m3u` |
 | 🇧🇩 Bangladesh | 27 | 27 | `https://techug256.github.io/iptvds/playlists/country/bd.m3u` |
@@ -104,55 +102,55 @@ One playlist per country, best stream per channel.
 | 🇵🇷 Puerto Rico | 26 | 26 | `https://techug256.github.io/iptvds/playlists/country/pr.m3u` |
 | 🇰🇭 Cambodia | 25 | 25 | `https://techug256.github.io/iptvds/playlists/country/kh.m3u` |
 | 🇿🇦 South Africa | 25 | 25 | `https://techug256.github.io/iptvds/playlists/country/za.m3u` |
-| 🇦🇱 Albania | 24 | 24 | `https://techug256.github.io/iptvds/playlists/country/al.m3u` |
 | 🇭🇷 Croatia | 24 | 24 | `https://techug256.github.io/iptvds/playlists/country/hr.m3u` |
 | 🇫🇮 Finland | 23 | 23 | `https://techug256.github.io/iptvds/playlists/country/fi.m3u` |
 | 🇵🇦 Panama | 23 | 23 | `https://techug256.github.io/iptvds/playlists/country/pa.m3u` |
 | 🇸🇬 Singapore | 23 | 23 | `https://techug256.github.io/iptvds/playlists/country/sg.m3u` |
+| 🇦🇱 Albania | 22 | 22 | `https://techug256.github.io/iptvds/playlists/country/al.m3u` |
 | 🇪🇪 Estonia | 22 | 22 | `https://techug256.github.io/iptvds/playlists/country/ee.m3u` |
 | 🇲🇩 Moldova | 22 | 22 | `https://techug256.github.io/iptvds/playlists/country/md.m3u` |
 | 🇦🇿 Azerbaijan | 21 | 21 | `https://techug256.github.io/iptvds/playlists/country/az.m3u` |
 | 🇵🇸 Palestine | 21 | 21 | `https://techug256.github.io/iptvds/playlists/country/ps.m3u` |
 | 🇨🇲 Cameroon | 19 | 19 | `https://techug256.github.io/iptvds/playlists/country/cm.m3u` |
-| 🇯🇴 Jordan | 19 | 19 | `https://techug256.github.io/iptvds/playlists/country/jo.m3u` |
 | 🇱🇰 Sri Lanka | 19 | 19 | `https://techug256.github.io/iptvds/playlists/country/lk.m3u` |
 | 🇲🇲 Myanmar | 19 | 19 | `https://techug256.github.io/iptvds/playlists/country/mm.m3u` |
 | 🇳🇮 Nicaragua | 19 | 19 | `https://techug256.github.io/iptvds/playlists/country/ni.m3u` |
 | 🇨🇩 Democratic Republic of the Congo | 18 | 18 | `https://techug256.github.io/iptvds/playlists/country/cd.m3u` |
 | 🇨🇮 Ivory Coast | 18 | 18 | `https://techug256.github.io/iptvds/playlists/country/ci.m3u` |
 | 🇨🇾 Cyprus | 18 | 18 | `https://techug256.github.io/iptvds/playlists/country/cy.m3u` |
+| 🇯🇴 Jordan | 18 | 18 | `https://techug256.github.io/iptvds/playlists/country/jo.m3u` |
+| 🇶🇦 Qatar | 18 | 18 | `https://techug256.github.io/iptvds/playlists/country/qa.m3u` |
+| 🇪🇬 Egypt | 17 | 17 | `https://techug256.github.io/iptvds/playlists/country/eg.m3u` |
 | 🇯🇵 Japan | 17 | 17 | `https://techug256.github.io/iptvds/playlists/country/jp.m3u` |
 | 🇰🇿 Kazakhstan | 17 | 17 | `https://techug256.github.io/iptvds/playlists/country/kz.m3u` |
 | 🇦🇫 Afghanistan | 16 | 16 | `https://techug256.github.io/iptvds/playlists/country/af.m3u` |
 | 🇧🇦 Bosnia and Herzegovina | 16 | 16 | `https://techug256.github.io/iptvds/playlists/country/ba.m3u` |
-| 🇩🇿 Algeria | 16 | 16 | `https://techug256.github.io/iptvds/playlists/country/dz.m3u` |
+| 🇳🇿 New Zealand | 16 | 16 | `https://techug256.github.io/iptvds/playlists/country/nz.m3u` |
 | 🇧🇾 Belarus | 15 | 15 | `https://techug256.github.io/iptvds/playlists/country/by.m3u` |
 | 🇬🇪 Georgia | 15 | 15 | `https://techug256.github.io/iptvds/playlists/country/ge.m3u` |
-| 🇮🇪 Ireland | 15 | 15 | `https://techug256.github.io/iptvds/playlists/country/ie.m3u` |
 | 🇰🇬 Kyrgyzstan | 15 | 15 | `https://techug256.github.io/iptvds/playlists/country/kg.m3u` |
-| 🇵🇭 Philippines | 15 | 15 | `https://techug256.github.io/iptvds/playlists/country/ph.m3u` |
 | 🇸🇳 Senegal | 15 | 15 | `https://techug256.github.io/iptvds/playlists/country/sn.m3u` |
-| 🇰🇼 Kuwait | 14 | 14 | `https://techug256.github.io/iptvds/playlists/country/kw.m3u` |
-| 🇲🇦 Morocco | 14 | 14 | `https://techug256.github.io/iptvds/playlists/country/ma.m3u` |
 | 🇹🇯 Tajikistan | 14 | 14 | `https://techug256.github.io/iptvds/playlists/country/tj.m3u` |
 | 🇭🇹 Haiti | 13 | 13 | `https://techug256.github.io/iptvds/playlists/country/ht.m3u` |
+| 🇮🇪 Ireland | 13 | 13 | `https://techug256.github.io/iptvds/playlists/country/ie.m3u` |
 | 🇱🇹 Lithuania | 13 | 13 | `https://techug256.github.io/iptvds/playlists/country/lt.m3u` |
-| 🇳🇴 Norway | 13 | 13 | `https://techug256.github.io/iptvds/playlists/country/no.m3u` |
-| 🇽🇰 Kosovo | 13 | 13 | `https://techug256.github.io/iptvds/playlists/country/xk.m3u` |
+| 🇵🇭 Philippines | 13 | 13 | `https://techug256.github.io/iptvds/playlists/country/ph.m3u` |
 | 🇧🇯 Benin | 12 | 12 | `https://techug256.github.io/iptvds/playlists/country/bj.m3u` |
 | 🇬🇭 Ghana | 12 | 12 | `https://techug256.github.io/iptvds/playlists/country/gh.m3u` |
 | 🇱🇺 Luxembourg | 12 | 12 | `https://techug256.github.io/iptvds/playlists/country/lu.m3u` |
 | 🇺🇾 Uruguay | 12 | 12 | `https://techug256.github.io/iptvds/playlists/country/uy.m3u` |
 | 🇦🇼 Aruba | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/aw.m3u` |
 | 🇩🇰 Denmark | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/dk.m3u` |
+| 🇰🇼 Kuwait | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/kw.m3u` |
 | 🇱🇻 Latvia | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/lv.m3u` |
-| 🇳🇿 New Zealand | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/nz.m3u` |
 | 🇸🇮 Slovenia | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/si.m3u` |
-| 🇸🇾 Syria | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/sy.m3u` |
 | 🇹🇬 Togo | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/tg.m3u` |
-| 🇹🇳 Tunisia | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/tn.m3u` |
+| 🇽🇰 Kosovo | 11 | 11 | `https://techug256.github.io/iptvds/playlists/country/xk.m3u` |
 | 🇬🇳 Guinea | 10 | 10 | `https://techug256.github.io/iptvds/playlists/country/gn.m3u` |
 | 🇲🇻 Maldives | 10 | 10 | `https://techug256.github.io/iptvds/playlists/country/mv.m3u` |
+| 🇸🇾 Syria | 10 | 10 | `https://techug256.github.io/iptvds/playlists/country/sy.m3u` |
+| 🇲🇦 Morocco | 9 | 9 | `https://techug256.github.io/iptvds/playlists/country/ma.m3u` |
+| 🇳🇴 Norway | 9 | 9 | `https://techug256.github.io/iptvds/playlists/country/no.m3u` |
 | 🇳🇵 Nepal | 9 | 9 | `https://techug256.github.io/iptvds/playlists/country/np.m3u` |
 | 🇯🇲 Jamaica | 8 | 8 | `https://techug256.github.io/iptvds/playlists/country/jm.m3u` |
 | 🇱🇦 Laos | 8 | 8 | `https://techug256.github.io/iptvds/playlists/country/la.m3u` |
@@ -161,13 +159,13 @@ One playlist per country, best stream per channel.
 | 🇹🇲 Turkmenistan | 8 | 8 | `https://techug256.github.io/iptvds/playlists/country/tm.m3u` |
 | 🇹🇹 Trinidad and Tobago | 8 | 8 | `https://techug256.github.io/iptvds/playlists/country/tt.m3u` |
 | 🇺🇿 Uzbekistan | 8 | 8 | `https://techug256.github.io/iptvds/playlists/country/uz.m3u` |
-| 🇾🇪 Yemen | 8 | 8 | `https://techug256.github.io/iptvds/playlists/country/ye.m3u` |
 | 🇲🇪 Montenegro | 7 | 7 | `https://techug256.github.io/iptvds/playlists/country/me.m3u` |
 | 🇲🇹 Malta | 7 | 7 | `https://techug256.github.io/iptvds/playlists/country/mt.m3u` |
 | 🇲🇾 Malaysia | 7 | 7 | `https://techug256.github.io/iptvds/playlists/country/my.m3u` |
 | 🇷🇼 Rwanda | 7 | 7 | `https://techug256.github.io/iptvds/playlists/country/rw.m3u` |
 | 🇹🇿 Tanzania | 7 | 7 | `https://techug256.github.io/iptvds/playlists/country/tz.m3u` |
 | 🇧🇫 Burkina Faso | 6 | 6 | `https://techug256.github.io/iptvds/playlists/country/bf.m3u` |
+| 🇩🇿 Algeria | 6 | 6 | `https://techug256.github.io/iptvds/playlists/country/dz.m3u` |
 | 🇲🇴 Macao | 6 | 6 | `https://techug256.github.io/iptvds/playlists/country/mo.m3u` |
 | 🇲🇶 Martinique | 6 | 6 | `https://techug256.github.io/iptvds/playlists/country/mq.m3u` |
 | 🇸🇽 Sint Maarten | 6 | 6 | `https://techug256.github.io/iptvds/playlists/country/sx.m3u` |
@@ -177,7 +175,6 @@ One playlist per country, best stream per channel.
 | 🇨🇼 Curacao | 5 | 5 | `https://techug256.github.io/iptvds/playlists/country/cw.m3u` |
 | 🇬🇵 Guadeloupe | 5 | 5 | `https://techug256.github.io/iptvds/playlists/country/gp.m3u` |
 | 🇴🇲 Oman | 5 | 5 | `https://techug256.github.io/iptvds/playlists/country/om.m3u` |
-| 🇸🇩 Sudan | 5 | 5 | `https://techug256.github.io/iptvds/playlists/country/sd.m3u` |
 | 🇦🇲 Armenia | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/am.m3u` |
 | 🇧🇸 Bahamas | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/bs.m3u` |
 | 🇨🇺 Cuba | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/cu.m3u` |
@@ -186,6 +183,9 @@ One playlist per country, best stream per channel.
 | 🇱🇾 Libya | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/ly.m3u` |
 | 🇲🇱 Mali | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/ml.m3u` |
 | 🇳🇪 Niger | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/ne.m3u` |
+| 🇸🇩 Sudan | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/sd.m3u` |
+| 🇹🇳 Tunisia | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/tn.m3u` |
+| 🇾🇪 Yemen | 4 | 4 | `https://techug256.github.io/iptvds/playlists/country/ye.m3u` |
 | 🇦🇴 Angola | 3 | 3 | `https://techug256.github.io/iptvds/playlists/country/ao.m3u` |
 | 🇧🇮 Burundi | 3 | 3 | `https://techug256.github.io/iptvds/playlists/country/bi.m3u` |
 | 🇪🇹 Ethiopia | 3 | 3 | `https://techug256.github.io/iptvds/playlists/country/et.m3u` |
@@ -214,7 +214,6 @@ One playlist per country, best stream per channel.
 | 🇳🇨 New Caledonia | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/nc.m3u` |
 | 🇵🇬 Papua New Guinea | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/pg.m3u` |
 | 🇸🇱 Sierra Leone | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/sl.m3u` |
-| 🇸🇸 South Sudan | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/ss.m3u` |
 | 🇹🇩 Chad | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/td.m3u` |
 | 🇻🇦 Vatican City | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/va.m3u` |
 | 🇻🇨 Saint Vincent and the Grenadines | 1 | 1 | `https://techug256.github.io/iptvds/playlists/country/vc.m3u` |
@@ -232,32 +231,32 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,609 | 2,609 | `https://techug256.github.io/iptvds/playlists/category/general.m3u` |
-| News | 1,038 | 1,038 | `https://techug256.github.io/iptvds/playlists/category/news.m3u` |
-| Entertainment | 854 | 854 | `https://techug256.github.io/iptvds/playlists/category/entertainment.m3u` |
-| Religious | 792 | 792 | `https://techug256.github.io/iptvds/playlists/category/religious.m3u` |
-| Music | 758 | 758 | `https://techug256.github.io/iptvds/playlists/category/music.m3u` |
-| Movies | 664 | 664 | `https://techug256.github.io/iptvds/playlists/category/movies.m3u` |
-| Sports | 479 | 479 | `https://techug256.github.io/iptvds/playlists/category/sports.m3u` |
-| Kids | 396 | 396 | `https://techug256.github.io/iptvds/playlists/category/kids.m3u` |
-| Series | 388 | 388 | `https://techug256.github.io/iptvds/playlists/category/series.m3u` |
-| Documentary | 207 | 207 | `https://techug256.github.io/iptvds/playlists/category/documentary.m3u` |
-| Culture | 194 | 194 | `https://techug256.github.io/iptvds/playlists/category/culture.m3u` |
+| General | 2,577 | 2,577 | `https://techug256.github.io/iptvds/playlists/category/general.m3u` |
+| News | 1,013 | 1,013 | `https://techug256.github.io/iptvds/playlists/category/news.m3u` |
+| Entertainment | 818 | 818 | `https://techug256.github.io/iptvds/playlists/category/entertainment.m3u` |
+| Religious | 784 | 784 | `https://techug256.github.io/iptvds/playlists/category/religious.m3u` |
+| Music | 755 | 755 | `https://techug256.github.io/iptvds/playlists/category/music.m3u` |
+| Movies | 614 | 614 | `https://techug256.github.io/iptvds/playlists/category/movies.m3u` |
+| Sports | 388 | 388 | `https://techug256.github.io/iptvds/playlists/category/sports.m3u` |
+| Series | 374 | 374 | `https://techug256.github.io/iptvds/playlists/category/series.m3u` |
+| Kids | 368 | 368 | `https://techug256.github.io/iptvds/playlists/category/kids.m3u` |
+| Documentary | 195 | 195 | `https://techug256.github.io/iptvds/playlists/category/documentary.m3u` |
 | Education | 193 | 193 | `https://techug256.github.io/iptvds/playlists/category/education.m3u` |
-| Legislative | 174 | 174 | `https://techug256.github.io/iptvds/playlists/category/legislative.m3u` |
-| Lifestyle | 155 | 155 | `https://techug256.github.io/iptvds/playlists/category/lifestyle.m3u` |
-| Comedy | 146 | 146 | `https://techug256.github.io/iptvds/playlists/category/comedy.m3u` |
-| Animation | 135 | 135 | `https://techug256.github.io/iptvds/playlists/category/animation.m3u` |
-| Classic | 82 | 82 | `https://techug256.github.io/iptvds/playlists/category/classic.m3u` |
+| Culture | 190 | 190 | `https://techug256.github.io/iptvds/playlists/category/culture.m3u` |
+| Legislative | 173 | 173 | `https://techug256.github.io/iptvds/playlists/category/legislative.m3u` |
+| Lifestyle | 145 | 145 | `https://techug256.github.io/iptvds/playlists/category/lifestyle.m3u` |
+| Comedy | 144 | 144 | `https://techug256.github.io/iptvds/playlists/category/comedy.m3u` |
+| Animation | 130 | 130 | `https://techug256.github.io/iptvds/playlists/category/animation.m3u` |
+| Classic | 80 | 80 | `https://techug256.github.io/iptvds/playlists/category/classic.m3u` |
 | Shop | 76 | 76 | `https://techug256.github.io/iptvds/playlists/category/shop.m3u` |
-| Business | 71 | 71 | `https://techug256.github.io/iptvds/playlists/category/business.m3u` |
-| Outdoor | 63 | 63 | `https://techug256.github.io/iptvds/playlists/category/outdoor.m3u` |
-| Travel | 62 | 62 | `https://techug256.github.io/iptvds/playlists/category/travel.m3u` |
-| Cooking | 56 | 56 | `https://techug256.github.io/iptvds/playlists/category/cooking.m3u` |
-| Family | 51 | 51 | `https://techug256.github.io/iptvds/playlists/category/family.m3u` |
+| Business | 70 | 70 | `https://techug256.github.io/iptvds/playlists/category/business.m3u` |
+| Outdoor | 64 | 64 | `https://techug256.github.io/iptvds/playlists/category/outdoor.m3u` |
+| Travel | 58 | 58 | `https://techug256.github.io/iptvds/playlists/category/travel.m3u` |
+| Cooking | 53 | 53 | `https://techug256.github.io/iptvds/playlists/category/cooking.m3u` |
+| Family | 48 | 48 | `https://techug256.github.io/iptvds/playlists/category/family.m3u` |
 | Public | 42 | 42 | `https://techug256.github.io/iptvds/playlists/category/public.m3u` |
 | Auto | 30 | 30 | `https://techug256.github.io/iptvds/playlists/category/auto.m3u` |
-| Science | 23 | 23 | `https://techug256.github.io/iptvds/playlists/category/science.m3u` |
+| Science | 22 | 22 | `https://techug256.github.io/iptvds/playlists/category/science.m3u` |
 | Weather | 16 | 16 | `https://techug256.github.io/iptvds/playlists/category/weather.m3u` |
 | Relax | 13 | 13 | `https://techug256.github.io/iptvds/playlists/category/relax.m3u` |
 | Interactive | 2 | 2 | `https://techug256.github.io/iptvds/playlists/category/interactive.m3u` |
@@ -269,48 +268,48 @@ One playlist per category — news, sports, movies, music and so on.
 One playlist per broadcast language.
 
 <details>
-<summary><b>225 playlists</b> — click to expand</summary>
+<summary><b>223 playlists</b> — click to expand</summary>
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,574 | 2,574 | `https://techug256.github.io/iptvds/playlists/language/eng.m3u` |
-| Spanish | 2,406 | 2,406 | `https://techug256.github.io/iptvds/playlists/language/spa.m3u` |
-| French | 521 | 521 | `https://techug256.github.io/iptvds/playlists/language/fra.m3u` |
-| Russian | 521 | 521 | `https://techug256.github.io/iptvds/playlists/language/rus.m3u` |
-| Arabic | 476 | 476 | `https://techug256.github.io/iptvds/playlists/language/ara.m3u` |
-| Portuguese | 466 | 466 | `https://techug256.github.io/iptvds/playlists/language/por.m3u` |
-| Italian | 371 | 371 | `https://techug256.github.io/iptvds/playlists/language/ita.m3u` |
-| Hindi | 329 | 329 | `https://techug256.github.io/iptvds/playlists/language/hin.m3u` |
-| German | 309 | 309 | `https://techug256.github.io/iptvds/playlists/language/deu.m3u` |
-| Chinese | 251 | 251 | `https://techug256.github.io/iptvds/playlists/language/zho.m3u` |
-| Romanian | 251 | 251 | `https://techug256.github.io/iptvds/playlists/language/ron.m3u` |
-| Turkish | 192 | 192 | `https://techug256.github.io/iptvds/playlists/language/tur.m3u` |
-| Dutch | 191 | 191 | `https://techug256.github.io/iptvds/playlists/language/nld.m3u` |
-| Persian | 178 | 178 | `https://techug256.github.io/iptvds/playlists/language/fas.m3u` |
-| Hungarian | 174 | 174 | `https://techug256.github.io/iptvds/playlists/language/hun.m3u` |
+| English | 2,477 | 2,477 | `https://techug256.github.io/iptvds/playlists/language/eng.m3u` |
+| Spanish | 2,370 | 2,370 | `https://techug256.github.io/iptvds/playlists/language/spa.m3u` |
+| Russian | 517 | 517 | `https://techug256.github.io/iptvds/playlists/language/rus.m3u` |
+| French | 485 | 485 | `https://techug256.github.io/iptvds/playlists/language/fra.m3u` |
+| Portuguese | 449 | 449 | `https://techug256.github.io/iptvds/playlists/language/por.m3u` |
+| Arabic | 367 | 367 | `https://techug256.github.io/iptvds/playlists/language/ara.m3u` |
+| Italian | 349 | 349 | `https://techug256.github.io/iptvds/playlists/language/ita.m3u` |
+| Hindi | 325 | 325 | `https://techug256.github.io/iptvds/playlists/language/hin.m3u` |
+| German | 304 | 304 | `https://techug256.github.io/iptvds/playlists/language/deu.m3u` |
+| Chinese | 252 | 252 | `https://techug256.github.io/iptvds/playlists/language/zho.m3u` |
+| Romanian | 245 | 245 | `https://techug256.github.io/iptvds/playlists/language/ron.m3u` |
+| Dutch | 180 | 180 | `https://techug256.github.io/iptvds/playlists/language/nld.m3u` |
+| Turkish | 180 | 180 | `https://techug256.github.io/iptvds/playlists/language/tur.m3u` |
+| Persian | 177 | 177 | `https://techug256.github.io/iptvds/playlists/language/fas.m3u` |
+| Hungarian | 171 | 171 | `https://techug256.github.io/iptvds/playlists/language/hun.m3u` |
 | Indonesian | 142 | 142 | `https://techug256.github.io/iptvds/playlists/language/ind.m3u` |
-| Ukrainian | 140 | 140 | `https://techug256.github.io/iptvds/playlists/language/ukr.m3u` |
-| Swedish | 129 | 129 | `https://techug256.github.io/iptvds/playlists/language/swe.m3u` |
-| Polish | 127 | 127 | `https://techug256.github.io/iptvds/playlists/language/pol.m3u` |
+| Ukrainian | 136 | 136 | `https://techug256.github.io/iptvds/playlists/language/ukr.m3u` |
 | Vietnamese | 127 | 127 | `https://techug256.github.io/iptvds/playlists/language/vie.m3u` |
-| Danish | 117 | 117 | `https://techug256.github.io/iptvds/playlists/language/dan.m3u` |
+| Polish | 117 | 117 | `https://techug256.github.io/iptvds/playlists/language/pol.m3u` |
+| Danish | 116 | 116 | `https://techug256.github.io/iptvds/playlists/language/dan.m3u` |
 | Tamil | 104 | 104 | `https://techug256.github.io/iptvds/playlists/language/tam.m3u` |
-| Greek | 99 | 99 | `https://techug256.github.io/iptvds/playlists/language/ell.m3u` |
-| Bulgarian | 97 | 97 | `https://techug256.github.io/iptvds/playlists/language/bul.m3u` |
-| Bengali | 92 | 92 | `https://techug256.github.io/iptvds/playlists/language/ben.m3u` |
-| Czech | 90 | 90 | `https://techug256.github.io/iptvds/playlists/language/ces.m3u` |
-| Norwegian | 90 | 90 | `https://techug256.github.io/iptvds/playlists/language/nor.m3u` |
+| Swedish | 100 | 100 | `https://techug256.github.io/iptvds/playlists/language/swe.m3u` |
+| Greek | 95 | 95 | `https://techug256.github.io/iptvds/playlists/language/ell.m3u` |
+| Bulgarian | 93 | 93 | `https://techug256.github.io/iptvds/playlists/language/bul.m3u` |
+| Bengali | 91 | 91 | `https://techug256.github.io/iptvds/playlists/language/ben.m3u` |
+| Czech | 87 | 87 | `https://techug256.github.io/iptvds/playlists/language/ces.m3u` |
 | Malayalam | 85 | 85 | `https://techug256.github.io/iptvds/playlists/language/mal.m3u` |
-| Urdu | 85 | 85 | `https://techug256.github.io/iptvds/playlists/language/urd.m3u` |
 | Korean | 84 | 84 | `https://techug256.github.io/iptvds/playlists/language/kor.m3u` |
+| Norwegian | 84 | 84 | `https://techug256.github.io/iptvds/playlists/language/nor.m3u` |
 | Thai | 77 | 77 | `https://techug256.github.io/iptvds/playlists/language/tha.m3u` |
 | Hebrew | 74 | 74 | `https://techug256.github.io/iptvds/playlists/language/heb.m3u` |
 | Panjabi | 73 | 73 | `https://techug256.github.io/iptvds/playlists/language/pan.m3u` |
 | Slovak | 70 | 70 | `https://techug256.github.io/iptvds/playlists/language/slk.m3u` |
+| Urdu | 68 | 68 | `https://techug256.github.io/iptvds/playlists/language/urd.m3u` |
 | Telugu | 67 | 67 | `https://techug256.github.io/iptvds/playlists/language/tel.m3u` |
-| Finnish | 53 | 53 | `https://techug256.github.io/iptvds/playlists/language/fin.m3u` |
-| Albanian | 49 | 49 | `https://techug256.github.io/iptvds/playlists/language/sqi.m3u` |
+| Finnish | 52 | 52 | `https://techug256.github.io/iptvds/playlists/language/fin.m3u` |
 | Catalan | 48 | 48 | `https://techug256.github.io/iptvds/playlists/language/cat.m3u` |
+| Albanian | 45 | 45 | `https://techug256.github.io/iptvds/playlists/language/sqi.m3u` |
 | Mongolian | 40 | 40 | `https://techug256.github.io/iptvds/playlists/language/mon.m3u` |
 | Serbian | 39 | 39 | `https://techug256.github.io/iptvds/playlists/language/srp.m3u` |
 | Kurdish | 35 | 35 | `https://techug256.github.io/iptvds/playlists/language/kur.m3u` |
@@ -318,38 +317,38 @@ One playlist per broadcast language.
 | Croatian | 28 | 28 | `https://techug256.github.io/iptvds/playlists/language/hrv.m3u` |
 | Macedonian | 26 | 26 | `https://techug256.github.io/iptvds/playlists/language/mkd.m3u` |
 | Swahili | 25 | 25 | `https://techug256.github.io/iptvds/playlists/language/swa.m3u` |
-| Pashto | 24 | 24 | `https://techug256.github.io/iptvds/playlists/language/pus.m3u` |
-| Marathi | 24 | 24 | `https://techug256.github.io/iptvds/playlists/language/mar.m3u` |
 | Khmer | 24 | 24 | `https://techug256.github.io/iptvds/playlists/language/khm.m3u` |
 | Azerbaijani | 23 | 23 | `https://techug256.github.io/iptvds/playlists/language/aze.m3u` |
+| Marathi | 23 | 23 | `https://techug256.github.io/iptvds/playlists/language/mar.m3u` |
 | Gujarati | 23 | 23 | `https://techug256.github.io/iptvds/playlists/language/guj.m3u` |
+| Pashto | 22 | 22 | `https://techug256.github.io/iptvds/playlists/language/pus.m3u` |
 | Japanese | 21 | 21 | `https://techug256.github.io/iptvds/playlists/language/jpn.m3u` |
 | Papiamento | 20 | 20 | `https://techug256.github.io/iptvds/playlists/language/pap.m3u` |
 | Kazakh | 19 | 19 | `https://techug256.github.io/iptvds/playlists/language/kaz.m3u` |
 | Burmese | 18 | 18 | `https://techug256.github.io/iptvds/playlists/language/mya.m3u` |
-| Slovenian | 17 | 17 | `https://techug256.github.io/iptvds/playlists/language/slv.m3u` |
 | Lithuanian | 16 | 16 | `https://techug256.github.io/iptvds/playlists/language/lit.m3u` |
+| Slovenian | 16 | 16 | `https://techug256.github.io/iptvds/playlists/language/slv.m3u` |
 | Assamese | 16 | 16 | `https://techug256.github.io/iptvds/playlists/language/asm.m3u` |
 | Belarusian | 15 | 15 | `https://techug256.github.io/iptvds/playlists/language/bel.m3u` |
 | Tajik | 15 | 15 | `https://techug256.github.io/iptvds/playlists/language/tgk.m3u` |
 | Yue Chinese | 15 | 15 | `https://techug256.github.io/iptvds/playlists/language/yue.m3u` |
 | Latvian | 14 | 14 | `https://techug256.github.io/iptvds/playlists/language/lav.m3u` |
-| Malay | 14 | 14 | `https://techug256.github.io/iptvds/playlists/language/msa.m3u` |
 | cze | 14 | 14 | `https://techug256.github.io/iptvds/playlists/language/cze.m3u` |
 | Georgian | 14 | 14 | `https://techug256.github.io/iptvds/playlists/language/kat.m3u` |
 | Haitian | 14 | 14 | `https://techug256.github.io/iptvds/playlists/language/hat.m3u` |
 | Kirghiz | 14 | 14 | `https://techug256.github.io/iptvds/playlists/language/kir.m3u` |
 | Bosnian | 13 | 13 | `https://techug256.github.io/iptvds/playlists/language/bos.m3u` |
+| Malay | 13 | 13 | `https://techug256.github.io/iptvds/playlists/language/msa.m3u` |
 | Ganda | 13 | 13 | `https://techug256.github.io/iptvds/playlists/language/lug.m3u` |
 | Dari (Parsi) | 12 | 12 | `https://techug256.github.io/iptvds/playlists/language/prd.m3u` |
 | Oriya (macrolanguage) | 12 | 12 | `https://techug256.github.io/iptvds/playlists/language/ori.m3u` |
 | Nepali | 12 | 12 | `https://techug256.github.io/iptvds/playlists/language/nep.m3u` |
 | Sinhala | 12 | 12 | `https://techug256.github.io/iptvds/playlists/language/sin.m3u` |
-| Tagalog | 12 | 12 | `https://techug256.github.io/iptvds/playlists/language/tgl.m3u` |
 | Bhojpuri | 11 | 11 | `https://techug256.github.io/iptvds/playlists/language/bho.m3u` |
 | Armenian | 10 | 10 | `https://techug256.github.io/iptvds/playlists/language/hye.m3u` |
 | Galician | 10 | 10 | `https://techug256.github.io/iptvds/playlists/language/glg.m3u` |
 | Somali | 10 | 10 | `https://techug256.github.io/iptvds/playlists/language/som.m3u` |
+| Tagalog | 10 | 10 | `https://techug256.github.io/iptvds/playlists/language/tgl.m3u` |
 | Estonian | 9 | 9 | `https://techug256.github.io/iptvds/playlists/language/est.m3u` |
 | Basque | 9 | 9 | `https://techug256.github.io/iptvds/playlists/language/eus.m3u` |
 | Dhivehi | 9 | 9 | `https://techug256.github.io/iptvds/playlists/language/div.m3u` |
@@ -386,14 +385,10 @@ One playlist per broadcast language.
 | Fon | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/fon.m3u` |
 | fre | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/fre.m3u` |
 | Islander Creole English | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/icr.m3u` |
-| Kabyle | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/kab.m3u` |
 | Mandinka | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/mnk.m3u` |
 | Konkani (macrolanguage) | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/kok.m3u` |
 | Odia | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/ory.m3u` |
 | Assyrian Neo-Aramaic | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/aii.m3u` |
-| Tachelhit | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/shi.m3u` |
-| Central Atlas Tamazight | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/tzm.m3u` |
-| Tarifit | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/rif.m3u` |
 | Bambara | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/bam.m3u` |
 | Tamashek | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/tmh.m3u` |
 | Cebuano | 2 | 2 | `https://techug256.github.io/iptvds/playlists/language/ceb.m3u` |
@@ -452,8 +447,12 @@ One playlist per broadcast language.
 | Fataleka | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/far.m3u` |
 | Sicilian | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/scn.m3u` |
 | Isekiri | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/its.m3u` |
+| Kabyle | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/kab.m3u` |
 | Tachawit | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/shy.m3u` |
+| Tachelhit | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/shi.m3u` |
 | Tamasheq | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/taq.m3u` |
+| Central Atlas Tamazight | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/tzm.m3u` |
+| Tarifit | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/rif.m3u` |
 | Algerian Sign Language | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/asp.m3u` |
 | Moroccan Sign Language | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/xms.m3u` |
 | Chewa | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/nya.m3u` |
@@ -466,14 +465,12 @@ One playlist per broadcast language.
 | Hiri Motu | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/hmo.m3u` |
 | Kapampangan | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/pam.m3u` |
 | Sindhi | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/snd.m3u` |
-| Lahnda | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/lah.m3u` |
 | Paraguayan Guaraní | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/gug.m3u` |
 | Guarani | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/grn.m3u` |
 | Tatar | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/tat.m3u` |
 | Yakut | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/sah.m3u` |
 | Bashkir | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/bak.m3u` |
 | Egyptian Arabic | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/arz.m3u` |
-| Sudanese Creole Arabic | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/pga.m3u` |
 | Ewe | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/ewe.m3u` |
 | Kabiyè | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/kbp.m3u` |
 | Min Nan Chinese | 1 | 1 | `https://techug256.github.io/iptvds/playlists/language/nan.m3u` |
